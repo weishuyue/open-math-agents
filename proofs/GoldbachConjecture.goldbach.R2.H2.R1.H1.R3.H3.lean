@@ -1290,10 +1290,339 @@ def oddPrimes := (Icc 3 1024).filter Nat.Prime
 def cap (p t : ℕ) : ℚ := (⌈max (absent p) (present p * ratio p ^ t) * scale⌉ : ℚ) / scale
 def productCap (t : ℕ) : ℚ :=
   (15/14) * present 2 * (100/131)^t * ∏ p ∈ oddPrimes, cap p t
+private def capChunk (t lo hi : ℕ) : ℚ :=
+  ∏ p ∈ Ico lo hi, if p.Prime then cap p t else 1
+
+private theorem capChunk_join (t : ℕ) {lo mid hi : ℕ} (a : lo ≤ mid) (b : mid ≤ hi) :
+    capChunk t lo mid * capChunk t mid hi = capChunk t lo hi := prod_Ico_consecutive _ a b
+
+private theorem product_eq_chunks (t : ℕ) :
+    (∏ p ∈ oddPrimes, cap p t) = capChunk t 3 1025 := by
+  unfold oddPrimes capChunk
+  rw [prod_filter]
+  congr
+
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 50000 in
-theorem caps_checked : productCap 0 ≤ 49/2 ∧ productCap 1 ≤ 83/10 ∧ productCap 2 ≤ 87/20 := by
-  decide +kernel
+private theorem base_bound : 0 ≤ present 2 ∧ present 2 ≤ 16762507/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_0 : 0 ≤ capChunk 0 3 67 ∧ capChunk 0 3 67 ≤ 128290154/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_1 : 0 ≤ capChunk 0 67 131 ∧ capChunk 0 67 131 ≤ 10215854/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_2 : 0 ≤ capChunk 0 131 195 ∧ capChunk 0 131 195 ≤ 10076237/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_3 : 0 ≤ capChunk 0 195 259 ∧ capChunk 0 195 259 ≤ 10037163/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_4 : 0 ≤ capChunk 0 259 323 ∧ capChunk 0 259 323 ≤ 10025430/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_5 : 0 ≤ capChunk 0 323 387 ∧ capChunk 0 323 387 ≤ 10016563/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_6 : 0 ≤ capChunk 0 387 451 ∧ capChunk 0 387 451 ≤ 10014160/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_7 : 0 ≤ capChunk 0 451 515 ∧ capChunk 0 451 515 ≤ 10010445/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_8 : 0 ≤ capChunk 0 515 579 ∧ capChunk 0 515 579 ≤ 10007623/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_9 : 0 ≤ capChunk 0 579 643 ∧ capChunk 0 579 643 ≤ 10007253/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_10 : 0 ≤ capChunk 0 643 707 ∧ capChunk 0 643 707 ≤ 10006302/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_11 : 0 ≤ capChunk 0 707 771 ∧ capChunk 0 707 771 ≤ 10005402/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_12 : 0 ≤ capChunk 0 771 835 ∧ capChunk 0 771 835 ≤ 10004251/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_13 : 0 ≤ capChunk 0 835 899 ∧ capChunk 0 835 899 ≤ 10003821/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_14 : 0 ≤ capChunk 0 899 963 ∧ capChunk 0 899 963 ≤ 10003051/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_0_15 : 0 ≤ capChunk 0 963 1025 ∧ capChunk 0 963 1025 ≤ 10003451/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem product_bound_0 : productCap 0 ≤ 49/2 := by
+  obtain ⟨bp, bu⟩ := base_bound
+  obtain ⟨p0,u0⟩ := chunk_0_0
+  obtain ⟨p1,u1⟩ := chunk_0_1
+  obtain ⟨p2,u2⟩ := chunk_0_2
+  obtain ⟨p3,u3⟩ := chunk_0_3
+  obtain ⟨p4,u4⟩ := chunk_0_4
+  obtain ⟨p5,u5⟩ := chunk_0_5
+  obtain ⟨p6,u6⟩ := chunk_0_6
+  obtain ⟨p7,u7⟩ := chunk_0_7
+  obtain ⟨p8,u8⟩ := chunk_0_8
+  obtain ⟨p9,u9⟩ := chunk_0_9
+  obtain ⟨p10,u10⟩ := chunk_0_10
+  obtain ⟨p11,u11⟩ := chunk_0_11
+  obtain ⟨p12,u12⟩ := chunk_0_12
+  obtain ⟨p13,u13⟩ := chunk_0_13
+  obtain ⟨p14,u14⟩ := chunk_0_14
+  obtain ⟨p15,u15⟩ := chunk_0_15
+  unfold productCap
+  rw [product_eq_chunks,
+    ← capChunk_join 0 (by decide : 3 ≤ 963) (by decide : 963 ≤ 1025),
+    ← capChunk_join 0 (by decide : 3 ≤ 899) (by decide : 899 ≤ 963),
+    ← capChunk_join 0 (by decide : 3 ≤ 835) (by decide : 835 ≤ 899),
+    ← capChunk_join 0 (by decide : 3 ≤ 771) (by decide : 771 ≤ 835),
+    ← capChunk_join 0 (by decide : 3 ≤ 707) (by decide : 707 ≤ 771),
+    ← capChunk_join 0 (by decide : 3 ≤ 643) (by decide : 643 ≤ 707),
+    ← capChunk_join 0 (by decide : 3 ≤ 579) (by decide : 579 ≤ 643),
+    ← capChunk_join 0 (by decide : 3 ≤ 515) (by decide : 515 ≤ 579),
+    ← capChunk_join 0 (by decide : 3 ≤ 451) (by decide : 451 ≤ 515),
+    ← capChunk_join 0 (by decide : 3 ≤ 387) (by decide : 387 ≤ 451),
+    ← capChunk_join 0 (by decide : 3 ≤ 323) (by decide : 323 ≤ 387),
+    ← capChunk_join 0 (by decide : 3 ≤ 259) (by decide : 259 ≤ 323),
+    ← capChunk_join 0 (by decide : 3 ≤ 195) (by decide : 195 ≤ 259),
+    ← capChunk_join 0 (by decide : 3 ≤ 131) (by decide : 131 ≤ 195),
+    ← capChunk_join 0 (by decide : 3 ≤ 67) (by decide : 67 ≤ 131)]
+  calc
+    _ ≤ (15/14:ℚ)*(16762507/10000000)*(100/131)^0*((128290154/10000000)*(10215854/10000000)*(10076237/10000000)*(10037163/10000000)*(10025430/10000000)*(10016563/10000000)*(10014160/10000000)*(10010445/10000000)*(10007623/10000000)*(10007253/10000000)*(10006302/10000000)*(10005402/10000000)*(10004251/10000000)*(10003821/10000000)*(10003051/10000000)*(10003451/10000000)) := by gcongr
+    _ ≤ _ := by norm_num
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_0 : 0 ≤ capChunk 1 3 67 ∧ capChunk 1 3 67 ≤ 57936960/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_1 : 0 ≤ capChunk 1 67 131 ∧ capChunk 1 67 131 ≤ 10192598/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_2 : 0 ≤ capChunk 1 131 195 ∧ capChunk 1 131 195 ≤ 10076237/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_3 : 0 ≤ capChunk 1 195 259 ∧ capChunk 1 195 259 ≤ 10037163/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_4 : 0 ≤ capChunk 1 259 323 ∧ capChunk 1 259 323 ≤ 10025430/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_5 : 0 ≤ capChunk 1 323 387 ∧ capChunk 1 323 387 ≤ 10016563/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_6 : 0 ≤ capChunk 1 387 451 ∧ capChunk 1 387 451 ≤ 10014160/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_7 : 0 ≤ capChunk 1 451 515 ∧ capChunk 1 451 515 ≤ 10010445/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_8 : 0 ≤ capChunk 1 515 579 ∧ capChunk 1 515 579 ≤ 10007623/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_9 : 0 ≤ capChunk 1 579 643 ∧ capChunk 1 579 643 ≤ 10007253/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_10 : 0 ≤ capChunk 1 643 707 ∧ capChunk 1 643 707 ≤ 10006302/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_11 : 0 ≤ capChunk 1 707 771 ∧ capChunk 1 707 771 ≤ 10005402/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_12 : 0 ≤ capChunk 1 771 835 ∧ capChunk 1 771 835 ≤ 10004251/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_13 : 0 ≤ capChunk 1 835 899 ∧ capChunk 1 835 899 ≤ 10003821/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_14 : 0 ≤ capChunk 1 899 963 ∧ capChunk 1 899 963 ≤ 10003051/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_1_15 : 0 ≤ capChunk 1 963 1025 ∧ capChunk 1 963 1025 ≤ 10003451/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem product_bound_1 : productCap 1 ≤ 83/10 := by
+  obtain ⟨bp, bu⟩ := base_bound
+  obtain ⟨p0,u0⟩ := chunk_1_0
+  obtain ⟨p1,u1⟩ := chunk_1_1
+  obtain ⟨p2,u2⟩ := chunk_1_2
+  obtain ⟨p3,u3⟩ := chunk_1_3
+  obtain ⟨p4,u4⟩ := chunk_1_4
+  obtain ⟨p5,u5⟩ := chunk_1_5
+  obtain ⟨p6,u6⟩ := chunk_1_6
+  obtain ⟨p7,u7⟩ := chunk_1_7
+  obtain ⟨p8,u8⟩ := chunk_1_8
+  obtain ⟨p9,u9⟩ := chunk_1_9
+  obtain ⟨p10,u10⟩ := chunk_1_10
+  obtain ⟨p11,u11⟩ := chunk_1_11
+  obtain ⟨p12,u12⟩ := chunk_1_12
+  obtain ⟨p13,u13⟩ := chunk_1_13
+  obtain ⟨p14,u14⟩ := chunk_1_14
+  obtain ⟨p15,u15⟩ := chunk_1_15
+  unfold productCap
+  rw [product_eq_chunks,
+    ← capChunk_join 1 (by decide : 3 ≤ 963) (by decide : 963 ≤ 1025),
+    ← capChunk_join 1 (by decide : 3 ≤ 899) (by decide : 899 ≤ 963),
+    ← capChunk_join 1 (by decide : 3 ≤ 835) (by decide : 835 ≤ 899),
+    ← capChunk_join 1 (by decide : 3 ≤ 771) (by decide : 771 ≤ 835),
+    ← capChunk_join 1 (by decide : 3 ≤ 707) (by decide : 707 ≤ 771),
+    ← capChunk_join 1 (by decide : 3 ≤ 643) (by decide : 643 ≤ 707),
+    ← capChunk_join 1 (by decide : 3 ≤ 579) (by decide : 579 ≤ 643),
+    ← capChunk_join 1 (by decide : 3 ≤ 515) (by decide : 515 ≤ 579),
+    ← capChunk_join 1 (by decide : 3 ≤ 451) (by decide : 451 ≤ 515),
+    ← capChunk_join 1 (by decide : 3 ≤ 387) (by decide : 387 ≤ 451),
+    ← capChunk_join 1 (by decide : 3 ≤ 323) (by decide : 323 ≤ 387),
+    ← capChunk_join 1 (by decide : 3 ≤ 259) (by decide : 259 ≤ 323),
+    ← capChunk_join 1 (by decide : 3 ≤ 195) (by decide : 195 ≤ 259),
+    ← capChunk_join 1 (by decide : 3 ≤ 131) (by decide : 131 ≤ 195),
+    ← capChunk_join 1 (by decide : 3 ≤ 67) (by decide : 67 ≤ 131)]
+  calc
+    _ ≤ (15/14:ℚ)*(16762507/10000000)*(100/131)^1*((57936960/10000000)*(10192598/10000000)*(10076237/10000000)*(10037163/10000000)*(10025430/10000000)*(10016563/10000000)*(10014160/10000000)*(10010445/10000000)*(10007623/10000000)*(10007253/10000000)*(10006302/10000000)*(10005402/10000000)*(10004251/10000000)*(10003821/10000000)*(10003051/10000000)*(10003451/10000000)) := by gcongr
+    _ ≤ _ := by norm_num
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_0 : 0 ≤ capChunk 2 3 67 ∧ capChunk 2 3 67 ≤ 39625351/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_1 : 0 ≤ capChunk 2 67 131 ∧ capChunk 2 67 131 ≤ 10192598/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_2 : 0 ≤ capChunk 2 131 195 ∧ capChunk 2 131 195 ≤ 10076237/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_3 : 0 ≤ capChunk 2 195 259 ∧ capChunk 2 195 259 ≤ 10037163/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_4 : 0 ≤ capChunk 2 259 323 ∧ capChunk 2 259 323 ≤ 10025430/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_5 : 0 ≤ capChunk 2 323 387 ∧ capChunk 2 323 387 ≤ 10016563/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_6 : 0 ≤ capChunk 2 387 451 ∧ capChunk 2 387 451 ≤ 10014160/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_7 : 0 ≤ capChunk 2 451 515 ∧ capChunk 2 451 515 ≤ 10010445/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_8 : 0 ≤ capChunk 2 515 579 ∧ capChunk 2 515 579 ≤ 10007623/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_9 : 0 ≤ capChunk 2 579 643 ∧ capChunk 2 579 643 ≤ 10007253/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_10 : 0 ≤ capChunk 2 643 707 ∧ capChunk 2 643 707 ≤ 10006302/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_11 : 0 ≤ capChunk 2 707 771 ∧ capChunk 2 707 771 ≤ 10005402/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_12 : 0 ≤ capChunk 2 771 835 ∧ capChunk 2 771 835 ≤ 10004251/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_13 : 0 ≤ capChunk 2 835 899 ∧ capChunk 2 835 899 ≤ 10003821/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_14 : 0 ≤ capChunk 2 899 963 ∧ capChunk 2 899 963 ≤ 10003051/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem chunk_2_15 : 0 ≤ capChunk 2 963 1025 ∧ capChunk 2 963 1025 ≤ 10003451/10000000 := by decide +kernel
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 50000 in
+private theorem product_bound_2 : productCap 2 ≤ 87/20 := by
+  obtain ⟨bp, bu⟩ := base_bound
+  obtain ⟨p0,u0⟩ := chunk_2_0
+  obtain ⟨p1,u1⟩ := chunk_2_1
+  obtain ⟨p2,u2⟩ := chunk_2_2
+  obtain ⟨p3,u3⟩ := chunk_2_3
+  obtain ⟨p4,u4⟩ := chunk_2_4
+  obtain ⟨p5,u5⟩ := chunk_2_5
+  obtain ⟨p6,u6⟩ := chunk_2_6
+  obtain ⟨p7,u7⟩ := chunk_2_7
+  obtain ⟨p8,u8⟩ := chunk_2_8
+  obtain ⟨p9,u9⟩ := chunk_2_9
+  obtain ⟨p10,u10⟩ := chunk_2_10
+  obtain ⟨p11,u11⟩ := chunk_2_11
+  obtain ⟨p12,u12⟩ := chunk_2_12
+  obtain ⟨p13,u13⟩ := chunk_2_13
+  obtain ⟨p14,u14⟩ := chunk_2_14
+  obtain ⟨p15,u15⟩ := chunk_2_15
+  unfold productCap
+  rw [product_eq_chunks,
+    ← capChunk_join 2 (by decide : 3 ≤ 963) (by decide : 963 ≤ 1025),
+    ← capChunk_join 2 (by decide : 3 ≤ 899) (by decide : 899 ≤ 963),
+    ← capChunk_join 2 (by decide : 3 ≤ 835) (by decide : 835 ≤ 899),
+    ← capChunk_join 2 (by decide : 3 ≤ 771) (by decide : 771 ≤ 835),
+    ← capChunk_join 2 (by decide : 3 ≤ 707) (by decide : 707 ≤ 771),
+    ← capChunk_join 2 (by decide : 3 ≤ 643) (by decide : 643 ≤ 707),
+    ← capChunk_join 2 (by decide : 3 ≤ 579) (by decide : 579 ≤ 643),
+    ← capChunk_join 2 (by decide : 3 ≤ 515) (by decide : 515 ≤ 579),
+    ← capChunk_join 2 (by decide : 3 ≤ 451) (by decide : 451 ≤ 515),
+    ← capChunk_join 2 (by decide : 3 ≤ 387) (by decide : 387 ≤ 451),
+    ← capChunk_join 2 (by decide : 3 ≤ 323) (by decide : 323 ≤ 387),
+    ← capChunk_join 2 (by decide : 3 ≤ 259) (by decide : 259 ≤ 323),
+    ← capChunk_join 2 (by decide : 3 ≤ 195) (by decide : 195 ≤ 259),
+    ← capChunk_join 2 (by decide : 3 ≤ 131) (by decide : 131 ≤ 195),
+    ← capChunk_join 2 (by decide : 3 ≤ 67) (by decide : 67 ≤ 131)]
+  calc
+    _ ≤ (15/14:ℚ)*(16762507/10000000)*(100/131)^2*((39625351/10000000)*(10192598/10000000)*(10076237/10000000)*(10037163/10000000)*(10025430/10000000)*(10016563/10000000)*(10014160/10000000)*(10010445/10000000)*(10007623/10000000)*(10007253/10000000)*(10006302/10000000)*(10005402/10000000)*(10004251/10000000)*(10003821/10000000)*(10003051/10000000)*(10003451/10000000)) := by gcongr
+    _ ≤ _ := by norm_num
+
+theorem caps_checked : productCap 0 ≤ 49/2 ∧ productCap 1 ≤ 83/10 ∧ productCap 2 ≤ 87/20 :=
+  ⟨product_bound_0, product_bound_1, product_bound_2⟩
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 50000 in
 theorem roots_checked (p : ℕ) (hp : 2 ≤ p) (hm : p ≤ 1024) :
