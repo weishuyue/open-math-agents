@@ -1,4 +1,4 @@
-import OMAReductions.R_GoldbachConjecture_goldbach_R2_H2_R1_H1_R3_H2_R1
+import OMAReductions.R_GoldbachConjecture_goldbach_R2_H2_R1_H1_R3_H2_R1_H1_R1
 import Mathlib
 
 /-! Weighted Möbius sum for 11815 ≤ n ≤ 600000.
@@ -2115,239 +2115,13 @@ theorem msCheck_sound (L K lam : ℕ) (lo0 hi0 : ℤ) (e0 : ℕ) (lo1 hi1 : ℤ)
 end MoebiusCert
 end
 
-section
 namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_1 : msCheck 1 0 0 0 0 216 100000000000000000000 100000000000000000000 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_2 : msCheck 2 1 1 100000000000000000000 100000000000000000000 216 16666666666666666666 16666666666666666667 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_4 : msCheck 4 2 2 16666666666666666666 16666666666666666667 216 (-952380952380952383) (-952380952380952380) 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_8 : msCheck 8 3 3 (-952380952380952383) (-952380952380952380) 216 6073926073926073922 6073926073926073929 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_16 : msCheck 16 4 4 6073926073926073922 6073926073926073929 216 (-6273313342445809080) (-6273313342445809064) 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_32 : msCheck 32 5 5 (-6273313342445809080) (-6273313342445809064) 216 1598324411119615933 1598324411119615968 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_64 : msCheck 64 6 6 1598324411119615933 1598324411119615968 216 (-56908035611049280) (-56908035611049206) 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_128 : msCheck 128 7 7 (-56908035611049280) (-56908035611049206) 216 454999943223174431 454999943223174584 216 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_256 : msCheck 256 8 8 454999943223174431 454999943223174584 216 (-456387989908772685) (-456387989908772375) 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_512 : msCheck 512 9 9 (-456387989908772685) (-456387989908772375) 216 (-149497340210166574) (-149497340210165954) 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_1024 : msCheck 1024 10 10 (-149497340210166574) (-149497340210165954) 216 427439404062123841 427439404062125082 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_2048 : msCheck 2048 11 11 427439404062123841 427439404062125082 216 (-411700669208190320) (-411700669208187833) 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_4096 : msCheck 4096 12 12 (-411700669208190320) (-411700669208187833) 216 287449843113061501 287449843113066479 216 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_8192 : msCheck 8192 12 13 287449843113061501 287449843113066479 216 187504656391995113 187504656392002578 218 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_12288 : msCheck 12288 12 13 187504656391995113 187504656392002578 218 (-184057954041869570) (-184057954041859612) 224 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_16384 : msCheck 16384 12 14 (-184057954041869570) (-184057954041859612) 224 125115572269902686 125115572269915135 230 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_20480 : msCheck 20480 12 14 125115572269902686 125115572269915135 230 (-210112380255359888) (-210112380255344953) 234 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_24576 : msCheck 24576 12 14 (-210112380255359888) (-210112380255344953) 234 (-32467173680443468) (-32467173680426038) 237 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_28672 : msCheck 28672 12 14 (-32467173680443468) (-32467173680426038) 237 92122881765826182 92122881765846098 240 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_32768 : msCheck 32768 12 15 92122881765826182 92122881765846098 240 (-10292015619175774) (-10292015619153367) 243 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_36864 : msCheck 36864 12 15 (-10292015619175774) (-10292015619153367) 243 (-10852521452158652) (-10852521452133762) 246 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_40960 : msCheck 40960 12 15 (-10852521452158652) (-10852521452133762) 246 1758221011082199 1758221011109589 248 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_45056 : msCheck 45056 12 15 1758221011082199 1758221011109589 248 164202600693525256 164202600693555138 250 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_49152 : msCheck 49152 12 15 164202600693525256 164202600693555138 250 31714582767022087 31714582767054459 252 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_53248 : msCheck 53248 12 15 31714582767022087 31714582767054459 252 (-98811088679870461) (-98811088679835605) 253 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_57344 : msCheck 57344 12 15 (-98811088679870461) (-98811088679835605) 253 (-87168336367224487) (-87168336367187137) 255 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_61440 : msCheck 61440 12 15 (-87168336367224487) (-87168336367187137) 255 17887774398079467 17887774398119307 256 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_65536 : msCheck 65536 12 16 17887774398079467 17887774398119307 256 131755073181700116 131755073181742442 258 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_69632 : msCheck 69632 12 16 131755073181700116 131755073181742442 258 51987388035670039 51987388035714855 259 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_73728 : msCheck 73728 12 16 51987388035670039 51987388035714855 259 (-8246433516560257) (-8246433516512955) 260 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_77824 : msCheck 77824 12 16 (-8246433516560257) (-8246433516512955) 260 (-20966852095516241) (-20966852095466452) 262 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_81920 : msCheck 81920 12 16 (-20966852095516241) (-20966852095466452) 262 74966006787945677 74966006787997960 263 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_86016 : msCheck 86016 12 16 74966006787945677 74966006787997960 263 (-4261322172573455) (-4261322172518678) 264 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_90112 : msCheck 90112 12 16 (-4261322172573455) (-4261322172518678) 264 (-70607950253197005) (-70607950253139732) 265 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_94208 : msCheck 94208 12 16 (-70607950253197005) (-70607950253139732) 265 (-76973034169508766) (-76973034169449008) 266 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_98304 : msCheck 98304 12 16 (-76973034169508766) (-76973034169449008) 266 (-59043126613729281) (-59043126613667024) 267 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_102400 : msCheck 102400 12 16 (-59043126613729281) (-59043126613667024) 267 (-30415748265563093) (-30415748265498349) 268 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_106496 : msCheck 106496 12 16 (-30415748265563093) (-30415748265498349) 268 1261261295132099 1261261295199335 269 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_110592 : msCheck 110592 12 16 1261261295132099 1261261295199335 269 78429832104606556 78429832104676277 269 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_114688 : msCheck 114688 12 16 78429832104606556 78429832104676277 269 91051794611636553 91051794611708757 270 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_118784 : msCheck 118784 12 16 91051794611636553 91051794611708757 270 35989946883578193 35989946883652884 271 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_122880 : msCheck 122880 12 16 35989946883578193 35989946883652884 271 26880749507556024 26880749507633216 272 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_126976 : msCheck 126976 12 16 26880749507556024 26880749507633216 272 (-9692184771331386) (-9692184771251702) 272 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_131072 : msCheck 131072 12 17 (-9692184771331386) (-9692184771251702) 272 8906327311399607 8906327311481774 273 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_135168 : msCheck 135168 12 17 8906327311399607 8906327311481774 273 (-64176123636603241) (-64176123636518580) 274 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_139264 : msCheck 139264 12 17 (-64176123636603241) (-64176123636518580) 274 (-39051089314320680) (-39051089314233523) 275 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_143360 : msCheck 143360 12 17 (-39051089314320680) (-39051089314233523) 275 (-37496257545039285) (-37496257544949642) 275 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_147456 : msCheck 147456 12 17 (-37496257545039285) (-37496257544949642) 275 (-24188968934102240) (-24188968934010105) 276 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_151552 : msCheck 151552 12 17 (-24188968934102240) (-24188968934010105) 276 (-41678698311069645) (-41678698310975024) 276 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_155648 : msCheck 155648 12 17 (-41678698311069645) (-41678698310975024) 276 (-44166657270345542) (-44166657270248431) 277 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_159744 : msCheck 159744 12 17 (-44166657270345542) (-44166657270248431) 277 305071212629949 305071212729542 278 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_163840 : msCheck 163840 12 17 305071212629949 305071212729542 278 28120028358067090 28120028358169175 278 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_167936 : msCheck 167936 12 17 28120028358067090 28120028358169175 278 46204824616551597 46204824616656172 279 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_172032 : msCheck 172032 12 17 46204824616551597 46204824616656172 279 55374580503434254 55374580503541321 279 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_176128 : msCheck 176128 12 17 55374580503434254 55374580503541321 279 36658835213309183 36658835213418739 280 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_180224 : msCheck 180224 12 17 36658835213309183 36658835213418739 280 13205765395690175 13205765395802228 280 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_184320 : msCheck 184320 12 17 13205765395690175 13205765395802228 280 20842644142078256 20842644142192797 281 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_188416 : msCheck 188416 12 17 20842644142078256 20842644142192797 281 31984508905656427 31984508905773457 281 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_192512 : msCheck 192512 12 17 31984508905656427 31984508905773457 281 3545160777974801 3545160778094314 282 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_196608 : msCheck 196608 12 17 3545160777974801 3545160778094314 282 2486500892270824 2486500892392831 282 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_200704 : msCheck 200704 12 17 2486500892270824 2486500892392831 282 36928890480075931 36928890480200432 283 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_204800 : msCheck 204800 12 17 36928890480075931 36928890480200432 283 (-29866260055898303) (-29866260055771316) 283 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_208896 : msCheck 208896 12 17 (-29866260055898303) (-29866260055771316) 283 (-9622881472338889) (-9622881472209411) 284 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_212992 : msCheck 212992 12 17 (-9622881472338889) (-9622881472209411) 284 (-6777755517708885) (-6777755517576917) 284 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_217088 : msCheck 217088 12 17 (-6777755517708885) (-6777755517576917) 284 (-16282464193625259) (-16282464193490800) 285 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_221184 : msCheck 221184 12 17 (-16282464193625259) (-16282464193490800) 285 (-28086138145380040) (-28086138145243089) 285 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_225280 : msCheck 225280 12 17 (-28086138145380040) (-28086138145243089) 285 (-40281283261962936) (-40281283261823497) 285 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_229376 : msCheck 229376 12 17 (-40281283261962936) (-40281283261823497) 285 (-29754624233462967) (-29754624233321037) 286 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_233472 : msCheck 233472 12 17 (-29754624233462967) (-29754624233321037) 286 (-13230147275570400) (-13230147275425979) 286 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_237568 : msCheck 237568 12 17 (-13230147275570400) (-13230147275425979) 286 (-21918087826936242) (-21918087826789332) 287 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_241664 : msCheck 241664 12 17 (-21918087826936242) (-21918087826789332) 287 (-13129151339215457) (-13129151339066064) 287 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_245760 : msCheck 245760 12 17 (-13129151339215457) (-13129151339066064) 287 (-13368394476551430) (-13368394476399542) 287 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_249856 : msCheck 249856 12 17 (-13368394476551430) (-13368394476399542) 287 (-8932384108269407) (-8932384108115026) 288 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_253952 : msCheck 253952 12 17 (-8932384108269407) (-8932384108115026) 288 (-22729921649126157) (-22729921648969287) 288 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_258048 : msCheck 258048 12 17 (-22729921649126157) (-22729921648969287) 288 8095258948094044 8095258948253400 288 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_262144 : msCheck 262144 12 18 8095258948094044 8095258948253400 288 (-964980203855298) (-964980203693448) 289 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_266240 : msCheck 266240 12 18 (-964980203855298) (-964980203693448) 289 (-20362411252987749) (-20362411252823411) 289 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_270336 : msCheck 270336 12 18 (-20362411252987749) (-20362411252823411) 289 1936987555462798 1936987555629625 290 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_274432 : msCheck 274432 12 18 1936987555462798 1936987555629625 290 (-999122718573930) (-999122718404611) 290 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_278528 : msCheck 278528 12 18 (-999122718573930) (-999122718404611) 290 15800278318550083 15800278318721897 290 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_282624 : msCheck 282624 12 18 15800278318550083 15800278318721897 290 28866148608921932 28866148609096243 291 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_286720 : msCheck 286720 12 18 28866148608921932 28866148609096243 291 34102353990400750 34102353990577550 291 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_290816 : msCheck 290816 12 18 34102353990400750 34102353990577550 291 47356121834892280 47356121835071563 291 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_294912 : msCheck 294912 12 18 47356121834892280 47356121835071563 291 74918306099951730 74918306100133501 292 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_299008 : msCheck 299008 12 18 74918306099951730 74918306100133501 292 55365868127574971 55365868127759239 292 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_303104 : msCheck 303104 12 18 55365868127574971 55365868127759239 292 56047157322451851 56047157322638613 292 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_307200 : msCheck 307200 12 18 56047157322451851 56047157322638613 292 49292288765126177 49292288765315426 292 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_311296 : msCheck 311296 12 18 49292288765126177 49292288765315426 292 47341065612527446 47341065612719187 293 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
 set_option maxRecDepth 100000 in
 theorem seg_315392 : msCheck 315392 12 18 47341065612527446 47341065612719187 293 32816632102592219 32816632102786450 293 = true := by decide +kernel
 set_option maxRecDepth 100000 in
@@ -2364,11 +2138,6 @@ set_option maxRecDepth 100000 in
 theorem seg_339968 : msCheck 339968 12 18 (-43168632761489750) (-43168632761283064) 295 (-52271173990941790) (-52271173990732615) 295 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_344064 : msCheck 344064 12 18 (-52271173990941790) (-52271173990732615) 295 (-58928651015574121) (-58928651015362455) 295 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
 set_option maxRecDepth 100000 in
 theorem seg_348160 : msCheck 348160 12 18 (-58928651015574121) (-58928651015362455) 295 (-60948614571741110) (-60948614571526953) 295 = true := by decide +kernel
 set_option maxRecDepth 100000 in
@@ -2385,11 +2154,6 @@ set_option maxRecDepth 100000 in
 theorem seg_372736 : msCheck 372736 12 18 976950788608201 976950788834799 297 (-3541285551267933) (-3541285551038850) 297 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_376832 : msCheck 376832 12 18 (-3541285551267933) (-3541285551038850) 297 6500344544654349 6500344544885918 297 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
 set_option maxRecDepth 100000 in
 theorem seg_380928 : msCheck 380928 12 18 6500344544654349 6500344544885918 297 (-1346041054616074) (-1346041054382007) 297 = true := by decide +kernel
 set_option maxRecDepth 100000 in
@@ -2406,11 +2170,6 @@ set_option maxRecDepth 100000 in
 theorem seg_405504 : msCheck 405504 12 18 13713264078095421 13713264078341922 299 18650557885097624 18650557885346617 299 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_409600 : msCheck 409600 12 18 18650557885097624 18650557885346617 299 37117993053666454 37117993053917939 299 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
 set_option maxRecDepth 100000 in
 theorem seg_413696 : msCheck 413696 12 18 37117993053666454 37117993053917939 299 35432733971218183 35432733971472163 299 = true := by decide +kernel
 set_option maxRecDepth 100000 in
@@ -2427,279 +2186,48 @@ set_option maxRecDepth 100000 in
 theorem seg_438272 : msCheck 438272 12 18 (-3437585117356594) (-3437585117090177) 300 (-6131557249735676) (-6131557249466765) 301 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_442368 : msCheck 442368 12 18 (-6131557249735676) (-6131557249466765) 301 (-3010541489966099) (-3010541489694698) 301 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
 set_option maxRecDepth 100000 in
 theorem seg_446464 : msCheck 446464 12 18 (-3010541489966099) (-3010541489694698) 301 9972922327533153 9972922327807046 301 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 theorem seg_450560 : msCheck 450560 12 18 9972922327533153 9972922327807046 301 8847125870232337 8847125870508723 301 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_454656 : msCheck 454656 12 18 8847125870232337 8847125870508723 301 28094757371896726 28094757372175600 301 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_458752 : msCheck 458752 12 18 28094757371896726 28094757372175600 301 48732840030924684 48732840031206055 302 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_462848 : msCheck 462848 12 18 48732840030924684 48732840031206055 302 38621002470162213 38621002470446073 302 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_466944 : msCheck 466944 12 18 38621002470162213 38621002470446073 302 23901748920039172 23901748920325529 302 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_471040 : msCheck 471040 12 18 23901748920039172 23901748920325529 302 17774000312117631 17774000312406473 302 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_475136 : msCheck 475136 12 18 17774000312117631 17774000312406473 302 7064153304749412 7064153305040747 302 = true := by decide +kernel
 end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_479232 : msCheck 479232 12 18 7064153304749412 7064153305040747 302 3120806964071220 3120806964365040 303 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_483328 : msCheck 483328 12 18 3120806964071220 3120806964365040 303 3785814100640983 3785814100937296 303 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_487424 : msCheck 487424 12 18 3785814100640983 3785814100937296 303 5822385277177519 5822385277476316 303 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_491520 : msCheck 491520 12 18 5822385277177519 5822385277476316 303 (-11367704511766328) (-11367704511465036) 303 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_495616 : msCheck 495616 12 18 (-11367704511766328) (-11367704511465036) 303 (-2287192487982663) (-2287192487678884) 303 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_499712 : msCheck 499712 12 18 (-2287192487982663) (-2287192487678884) 303 (-1318110026375422) (-1318110026069152) 304 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_503808 : msCheck 503808 12 18 (-1318110026375422) (-1318110026069152) 304 (-13230785882980466) (-13230785882671704) 304 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_507904 : msCheck 507904 12 18 (-13230785882980466) (-13230785882671704) 304 1864837729237710 1864837729548961 304 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_512000 : msCheck 512000 12 18 1864837729237710 1864837729548961 304 (-96268467239165) (-96268466925420) 304 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_516096 : msCheck 516096 12 18 (-96268467239165) (-96268466925420) 304 (-23875221713642641) (-23875221713326413) 304 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_520192 : msCheck 520192 12 18 (-23875221713642641) (-23875221713326413) 304 (-22548175307315371) (-22548175306996650) 304 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_524288 : msCheck 524288 12 19 (-22548175307315371) (-22548175306996650) 304 (-29420483808852105) (-29420483808530888) 305 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_528384 : msCheck 528384 12 19 (-29420483808852105) (-29420483808530888) 305 (-16402764148004310) (-16402764147680604) 305 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_532480 : msCheck 532480 12 19 (-16402764148004310) (-16402764147680604) 305 (-11368090467296075) (-11368090466969880) 305 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_536576 : msCheck 536576 12 19 (-11368090467296075) (-11368090466969880) 305 (-9891502003923790) (-9891502003595099) 305 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_540672 : msCheck 540672 12 19 (-9891502003923790) (-9891502003595099) 305 (-2717523024150773) (-2717523023819595) 305 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_544768 : msCheck 544768 12 19 (-2717523024150773) (-2717523023819595) 305 (-1958948960462801) (-1958948960129135) 306 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_548864 : msCheck 548864 12 19 (-1958948960462801) (-1958948960129135) 306 7285521057622686 7285521057958845 306 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_552960 : msCheck 552960 12 19 7285521057622686 7285521057958845 306 1700765377480862 1700765377819512 306 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_557056 : msCheck 557056 12 19 1700765377480862 1700765377819512 306 (-6307884535995659) (-6307884535654522) 306 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_561152 : msCheck 561152 12 19 (-6307884535995659) (-6307884535654522) 306 3310594107565951 3310594107909578 306 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_565248 : msCheck 565248 12 19 3310594107565951 3310594107909578 306 6293893061683878 6293893062029998 306 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_569344 : msCheck 569344 12 19 6293893061683878 6293893062029998 306 (-5607385641570870) (-5607385641222264) 307 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_573440 : msCheck 573440 12 19 (-5607385641570870) (-5607385641222264) 307 (-14806664772721197) (-14806664772370096) 307 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Ms
-set_option maxRecDepth 100000 in
-theorem seg_577536 : msCheck 577536 12 19 (-14806664772721197) (-14806664772370096) 307 (-10648630707403454) (-10648630707049867) 307 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_581632 : msCheck 581632 12 19 (-10648630707403454) (-10648630707049867) 307 (-14600518867129989) (-14600518866773913) 307 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_585728 : msCheck 585728 12 19 (-14600518867129989) (-14600518866773913) 307 (-27379887418231985) (-27379887417873422) 307 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_589824 : msCheck 589824 12 19 (-27379887418231985) (-27379887417873422) 307 (-28035845067909420) (-28035845067548371) 307 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_593920 : msCheck 593920 12 19 (-28035845067909420) (-28035845067548371) 307 (-42633878863858158) (-42633878863494614) 308 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-theorem seg_598016 : msCheck 598016 12 19 (-42633878863858158) (-42633878863494614) 308 (-38794011791550065) (-38794011791184032) 308 = true := by decide +kernel
-end MoebiusCert.Ms
-end
-
-section
-namespace MoebiusCert.Agg
 open MoebiusCert
-theorem msAll : MsGood 1 602111 0 0 (-38794011791550065) (-38794011791184032) := by
-  have h0 := msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_1
-  have h1 := MsGood.trans_eq (T := 3) h0 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_2) (by norm_num) (by norm_num)
-  have h2 := MsGood.trans_eq (T := 7) h1 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_4) (by norm_num) (by norm_num)
-  have h3 := MsGood.trans_eq (T := 15) h2 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_8) (by norm_num) (by norm_num)
-  have h4 := MsGood.trans_eq (T := 31) h3 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_16) (by norm_num) (by norm_num)
-  have h5 := MsGood.trans_eq (T := 63) h4 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_32) (by norm_num) (by norm_num)
-  have h6 := MsGood.trans_eq (T := 127) h5 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_64) (by norm_num) (by norm_num)
-  have h7 := MsGood.trans_eq (T := 255) h6 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_128) (by norm_num) (by norm_num)
-  have h8 := MsGood.trans_eq (T := 511) h7 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_256) (by norm_num) (by norm_num)
-  have h9 := MsGood.trans_eq (T := 1023) h8 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_512) (by norm_num) (by norm_num)
-  have h10 := MsGood.trans_eq (T := 2047) h9 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_1024) (by norm_num) (by norm_num)
-  have h11 := MsGood.trans_eq (T := 4095) h10 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_2048) (by norm_num) (by norm_num)
-  have h12 := MsGood.trans_eq (T := 8191) h11 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_4096) (by norm_num) (by norm_num)
-  have h13 := MsGood.trans_eq (T := 12287) h12 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_8192) (by norm_num) (by norm_num)
-  have h14 := MsGood.trans_eq (T := 16383) h13 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_12288) (by norm_num) (by norm_num)
-  have h15 := MsGood.trans_eq (T := 20479) h14 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_16384) (by norm_num) (by norm_num)
-  have h16 := MsGood.trans_eq (T := 24575) h15 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_20480) (by norm_num) (by norm_num)
-  have h17 := MsGood.trans_eq (T := 28671) h16 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_24576) (by norm_num) (by norm_num)
-  have h18 := MsGood.trans_eq (T := 32767) h17 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_28672) (by norm_num) (by norm_num)
-  have h19 := MsGood.trans_eq (T := 36863) h18 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_32768) (by norm_num) (by norm_num)
-  have h20 := MsGood.trans_eq (T := 40959) h19 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_36864) (by norm_num) (by norm_num)
-  have h21 := MsGood.trans_eq (T := 45055) h20 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_40960) (by norm_num) (by norm_num)
-  have h22 := MsGood.trans_eq (T := 49151) h21 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_45056) (by norm_num) (by norm_num)
-  have h23 := MsGood.trans_eq (T := 53247) h22 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_49152) (by norm_num) (by norm_num)
-  have h24 := MsGood.trans_eq (T := 57343) h23 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_53248) (by norm_num) (by norm_num)
-  have h25 := MsGood.trans_eq (T := 61439) h24 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_57344) (by norm_num) (by norm_num)
-  have h26 := MsGood.trans_eq (T := 65535) h25 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_61440) (by norm_num) (by norm_num)
-  have h27 := MsGood.trans_eq (T := 69631) h26 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_65536) (by norm_num) (by norm_num)
-  have h28 := MsGood.trans_eq (T := 73727) h27 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_69632) (by norm_num) (by norm_num)
-  have h29 := MsGood.trans_eq (T := 77823) h28 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_73728) (by norm_num) (by norm_num)
-  have h30 := MsGood.trans_eq (T := 81919) h29 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_77824) (by norm_num) (by norm_num)
-  have h31 := MsGood.trans_eq (T := 86015) h30 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_81920) (by norm_num) (by norm_num)
-  have h32 := MsGood.trans_eq (T := 90111) h31 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_86016) (by norm_num) (by norm_num)
-  have h33 := MsGood.trans_eq (T := 94207) h32 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_90112) (by norm_num) (by norm_num)
-  have h34 := MsGood.trans_eq (T := 98303) h33 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_94208) (by norm_num) (by norm_num)
-  have h35 := MsGood.trans_eq (T := 102399) h34 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_98304) (by norm_num) (by norm_num)
-  have h36 := MsGood.trans_eq (T := 106495) h35 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_102400) (by norm_num) (by norm_num)
-  have h37 := MsGood.trans_eq (T := 110591) h36 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_106496) (by norm_num) (by norm_num)
-  have h38 := MsGood.trans_eq (T := 114687) h37 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_110592) (by norm_num) (by norm_num)
-  have h39 := MsGood.trans_eq (T := 118783) h38 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_114688) (by norm_num) (by norm_num)
-  have h40 := MsGood.trans_eq (T := 122879) h39 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_118784) (by norm_num) (by norm_num)
-  have h41 := MsGood.trans_eq (T := 126975) h40 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_122880) (by norm_num) (by norm_num)
-  have h42 := MsGood.trans_eq (T := 131071) h41 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_126976) (by norm_num) (by norm_num)
-  have h43 := MsGood.trans_eq (T := 135167) h42 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_131072) (by norm_num) (by norm_num)
-  have h44 := MsGood.trans_eq (T := 139263) h43 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_135168) (by norm_num) (by norm_num)
-  have h45 := MsGood.trans_eq (T := 143359) h44 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_139264) (by norm_num) (by norm_num)
-  have h46 := MsGood.trans_eq (T := 147455) h45 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_143360) (by norm_num) (by norm_num)
-  have h47 := MsGood.trans_eq (T := 151551) h46 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_147456) (by norm_num) (by norm_num)
-  have h48 := MsGood.trans_eq (T := 155647) h47 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_151552) (by norm_num) (by norm_num)
-  have h49 := MsGood.trans_eq (T := 159743) h48 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_155648) (by norm_num) (by norm_num)
-  have h50 := MsGood.trans_eq (T := 163839) h49 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_159744) (by norm_num) (by norm_num)
-  have h51 := MsGood.trans_eq (T := 167935) h50 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_163840) (by norm_num) (by norm_num)
-  have h52 := MsGood.trans_eq (T := 172031) h51 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_167936) (by norm_num) (by norm_num)
-  have h53 := MsGood.trans_eq (T := 176127) h52 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_172032) (by norm_num) (by norm_num)
-  have h54 := MsGood.trans_eq (T := 180223) h53 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_176128) (by norm_num) (by norm_num)
-  have h55 := MsGood.trans_eq (T := 184319) h54 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_180224) (by norm_num) (by norm_num)
-  have h56 := MsGood.trans_eq (T := 188415) h55 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_184320) (by norm_num) (by norm_num)
-  have h57 := MsGood.trans_eq (T := 192511) h56 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_188416) (by norm_num) (by norm_num)
-  have h58 := MsGood.trans_eq (T := 196607) h57 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_192512) (by norm_num) (by norm_num)
-  have h59 := MsGood.trans_eq (T := 200703) h58 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_196608) (by norm_num) (by norm_num)
-  have h60 := MsGood.trans_eq (T := 204799) h59 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_200704) (by norm_num) (by norm_num)
-  have h61 := MsGood.trans_eq (T := 208895) h60 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_204800) (by norm_num) (by norm_num)
-  have h62 := MsGood.trans_eq (T := 212991) h61 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_208896) (by norm_num) (by norm_num)
-  have h63 := MsGood.trans_eq (T := 217087) h62 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_212992) (by norm_num) (by norm_num)
-  have h64 := MsGood.trans_eq (T := 221183) h63 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_217088) (by norm_num) (by norm_num)
-  have h65 := MsGood.trans_eq (T := 225279) h64 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_221184) (by norm_num) (by norm_num)
-  have h66 := MsGood.trans_eq (T := 229375) h65 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_225280) (by norm_num) (by norm_num)
-  have h67 := MsGood.trans_eq (T := 233471) h66 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_229376) (by norm_num) (by norm_num)
-  have h68 := MsGood.trans_eq (T := 237567) h67 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_233472) (by norm_num) (by norm_num)
-  have h69 := MsGood.trans_eq (T := 241663) h68 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_237568) (by norm_num) (by norm_num)
-  have h70 := MsGood.trans_eq (T := 245759) h69 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_241664) (by norm_num) (by norm_num)
-  have h71 := MsGood.trans_eq (T := 249855) h70 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_245760) (by norm_num) (by norm_num)
-  have h72 := MsGood.trans_eq (T := 253951) h71 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_249856) (by norm_num) (by norm_num)
-  have h73 := MsGood.trans_eq (T := 258047) h72 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_253952) (by norm_num) (by norm_num)
-  have h74 := MsGood.trans_eq (T := 262143) h73 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_258048) (by norm_num) (by norm_num)
-  have h75 := MsGood.trans_eq (T := 266239) h74 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_262144) (by norm_num) (by norm_num)
-  have h76 := MsGood.trans_eq (T := 270335) h75 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_266240) (by norm_num) (by norm_num)
-  have h77 := MsGood.trans_eq (T := 274431) h76 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_270336) (by norm_num) (by norm_num)
-  have h78 := MsGood.trans_eq (T := 278527) h77 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_274432) (by norm_num) (by norm_num)
-  have h79 := MsGood.trans_eq (T := 282623) h78 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_278528) (by norm_num) (by norm_num)
-  have h80 := MsGood.trans_eq (T := 286719) h79 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_282624) (by norm_num) (by norm_num)
-  have h81 := MsGood.trans_eq (T := 290815) h80 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_286720) (by norm_num) (by norm_num)
-  have h82 := MsGood.trans_eq (T := 294911) h81 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_290816) (by norm_num) (by norm_num)
-  have h83 := MsGood.trans_eq (T := 299007) h82 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_294912) (by norm_num) (by norm_num)
-  have h84 := MsGood.trans_eq (T := 303103) h83 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_299008) (by norm_num) (by norm_num)
-  have h85 := MsGood.trans_eq (T := 307199) h84 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_303104) (by norm_num) (by norm_num)
-  have h86 := MsGood.trans_eq (T := 311295) h85 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_307200) (by norm_num) (by norm_num)
-  have h87 := MsGood.trans_eq (T := 315391) h86 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_311296) (by norm_num) (by norm_num)
-  have h88 := MsGood.trans_eq (T := 319487) h87 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_315392) (by norm_num) (by norm_num)
-  have h89 := MsGood.trans_eq (T := 323583) h88 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_319488) (by norm_num) (by norm_num)
-  have h90 := MsGood.trans_eq (T := 327679) h89 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_323584) (by norm_num) (by norm_num)
-  have h91 := MsGood.trans_eq (T := 331775) h90 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_327680) (by norm_num) (by norm_num)
-  have h92 := MsGood.trans_eq (T := 335871) h91 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_331776) (by norm_num) (by norm_num)
-  have h93 := MsGood.trans_eq (T := 339967) h92 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_335872) (by norm_num) (by norm_num)
-  have h94 := MsGood.trans_eq (T := 344063) h93 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_339968) (by norm_num) (by norm_num)
-  have h95 := MsGood.trans_eq (T := 348159) h94 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_344064) (by norm_num) (by norm_num)
-  have h96 := MsGood.trans_eq (T := 352255) h95 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_348160) (by norm_num) (by norm_num)
-  have h97 := MsGood.trans_eq (T := 356351) h96 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_352256) (by norm_num) (by norm_num)
-  have h98 := MsGood.trans_eq (T := 360447) h97 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_356352) (by norm_num) (by norm_num)
-  have h99 := MsGood.trans_eq (T := 364543) h98 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_360448) (by norm_num) (by norm_num)
-  have h100 := MsGood.trans_eq (T := 368639) h99 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_364544) (by norm_num) (by norm_num)
-  have h101 := MsGood.trans_eq (T := 372735) h100 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_368640) (by norm_num) (by norm_num)
-  have h102 := MsGood.trans_eq (T := 376831) h101 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_372736) (by norm_num) (by norm_num)
-  have h103 := MsGood.trans_eq (T := 380927) h102 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_376832) (by norm_num) (by norm_num)
-  have h104 := MsGood.trans_eq (T := 385023) h103 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_380928) (by norm_num) (by norm_num)
-  have h105 := MsGood.trans_eq (T := 389119) h104 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_385024) (by norm_num) (by norm_num)
-  have h106 := MsGood.trans_eq (T := 393215) h105 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_389120) (by norm_num) (by norm_num)
-  have h107 := MsGood.trans_eq (T := 397311) h106 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_393216) (by norm_num) (by norm_num)
-  have h108 := MsGood.trans_eq (T := 401407) h107 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_397312) (by norm_num) (by norm_num)
-  have h109 := MsGood.trans_eq (T := 405503) h108 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_401408) (by norm_num) (by norm_num)
-  have h110 := MsGood.trans_eq (T := 409599) h109 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_405504) (by norm_num) (by norm_num)
-  have h111 := MsGood.trans_eq (T := 413695) h110 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_409600) (by norm_num) (by norm_num)
-  have h112 := MsGood.trans_eq (T := 417791) h111 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_413696) (by norm_num) (by norm_num)
-  have h113 := MsGood.trans_eq (T := 421887) h112 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_417792) (by norm_num) (by norm_num)
-  have h114 := MsGood.trans_eq (T := 425983) h113 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_421888) (by norm_num) (by norm_num)
-  have h115 := MsGood.trans_eq (T := 430079) h114 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_425984) (by norm_num) (by norm_num)
-  have h116 := MsGood.trans_eq (T := 434175) h115 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_430080) (by norm_num) (by norm_num)
-  have h117 := MsGood.trans_eq (T := 438271) h116 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_434176) (by norm_num) (by norm_num)
-  have h118 := MsGood.trans_eq (T := 442367) h117 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_438272) (by norm_num) (by norm_num)
-  have h119 := MsGood.trans_eq (T := 446463) h118 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_442368) (by norm_num) (by norm_num)
-  have h120 := MsGood.trans_eq (T := 450559) h119 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_446464) (by norm_num) (by norm_num)
-  have h121 := MsGood.trans_eq (T := 454655) h120 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_450560) (by norm_num) (by norm_num)
-  have h122 := MsGood.trans_eq (T := 458751) h121 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_454656) (by norm_num) (by norm_num)
-  have h123 := MsGood.trans_eq (T := 462847) h122 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_458752) (by norm_num) (by norm_num)
-  have h124 := MsGood.trans_eq (T := 466943) h123 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_462848) (by norm_num) (by norm_num)
-  have h125 := MsGood.trans_eq (T := 471039) h124 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_466944) (by norm_num) (by norm_num)
-  have h126 := MsGood.trans_eq (T := 475135) h125 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_471040) (by norm_num) (by norm_num)
-  have h127 := MsGood.trans_eq (T := 479231) h126 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_475136) (by norm_num) (by norm_num)
-  have h128 := MsGood.trans_eq (T := 483327) h127 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_479232) (by norm_num) (by norm_num)
-  have h129 := MsGood.trans_eq (T := 487423) h128 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_483328) (by norm_num) (by norm_num)
-  have h130 := MsGood.trans_eq (T := 491519) h129 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_487424) (by norm_num) (by norm_num)
-  have h131 := MsGood.trans_eq (T := 495615) h130 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_491520) (by norm_num) (by norm_num)
-  have h132 := MsGood.trans_eq (T := 499711) h131 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_495616) (by norm_num) (by norm_num)
-  have h133 := MsGood.trans_eq (T := 503807) h132 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_499712) (by norm_num) (by norm_num)
-  have h134 := MsGood.trans_eq (T := 507903) h133 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_503808) (by norm_num) (by norm_num)
-  have h135 := MsGood.trans_eq (T := 511999) h134 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_507904) (by norm_num) (by norm_num)
-  have h136 := MsGood.trans_eq (T := 516095) h135 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_512000) (by norm_num) (by norm_num)
-  have h137 := MsGood.trans_eq (T := 520191) h136 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_516096) (by norm_num) (by norm_num)
-  have h138 := MsGood.trans_eq (T := 524287) h137 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_520192) (by norm_num) (by norm_num)
-  have h139 := MsGood.trans_eq (T := 528383) h138 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_524288) (by norm_num) (by norm_num)
-  have h140 := MsGood.trans_eq (T := 532479) h139 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_528384) (by norm_num) (by norm_num)
-  have h141 := MsGood.trans_eq (T := 536575) h140 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_532480) (by norm_num) (by norm_num)
-  have h142 := MsGood.trans_eq (T := 540671) h141 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_536576) (by norm_num) (by norm_num)
-  have h143 := MsGood.trans_eq (T := 544767) h142 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_540672) (by norm_num) (by norm_num)
-  have h144 := MsGood.trans_eq (T := 548863) h143 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_544768) (by norm_num) (by norm_num)
-  have h145 := MsGood.trans_eq (T := 552959) h144 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_548864) (by norm_num) (by norm_num)
-  have h146 := MsGood.trans_eq (T := 557055) h145 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_552960) (by norm_num) (by norm_num)
-  have h147 := MsGood.trans_eq (T := 561151) h146 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_557056) (by norm_num) (by norm_num)
-  have h148 := MsGood.trans_eq (T := 565247) h147 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_561152) (by norm_num) (by norm_num)
-  have h149 := MsGood.trans_eq (T := 569343) h148 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_565248) (by norm_num) (by norm_num)
-  have h150 := MsGood.trans_eq (T := 573439) h149 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_569344) (by norm_num) (by norm_num)
-  have h151 := MsGood.trans_eq (T := 577535) h150 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_573440) (by norm_num) (by norm_num)
-  have h152 := MsGood.trans_eq (T := 581631) h151 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_577536) (by norm_num) (by norm_num)
-  have h153 := MsGood.trans_eq (T := 585727) h152 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_581632) (by norm_num) (by norm_num)
-  have h154 := MsGood.trans_eq (T := 589823) h153 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_585728) (by norm_num) (by norm_num)
-  have h155 := MsGood.trans_eq (T := 593919) h154 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_589824) (by norm_num) (by norm_num)
-  have h156 := MsGood.trans_eq (T := 598015) h155 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_593920) (by norm_num) (by norm_num)
-  have h157 := MsGood.trans_eq (T := 602111) h156 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_598016) (by norm_num) (by norm_num)
-  exact h157
-end MoebiusCert.Agg
-end
-
-section
-theorem OMA.solution : OMA.R_GoldbachConjecture_goldbach_R2_H2_R1_H1_R3_H2_R1.H1 := by
-  obtain ⟨bounds, _⟩ := MoebiusCert.Agg.msAll (by simp [MoebiusCert.MsInv, MoebiusCert.msum])
-  intro n lo hi
-  exact bounds n (by omega) (by omega) lo
-end
+theorem OMA.solution : OMA.R_GoldbachConjecture_goldbach_R2_H2_R1_H1_R3_H2_R1_H1_R1.H3 := by
+  have h0 := msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_303104
+  have h1 := MsGood.trans_eq (T := 8192) h0 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_307200) (by norm_num) (by norm_num)
+  have h2 := MsGood.trans_eq (T := 12288) h1 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_311296) (by norm_num) (by norm_num)
+  have h3 := MsGood.trans_eq (T := 16384) h2 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_315392) (by norm_num) (by norm_num)
+  have h4 := MsGood.trans_eq (T := 20480) h3 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_319488) (by norm_num) (by norm_num)
+  have h5 := MsGood.trans_eq (T := 24576) h4 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_323584) (by norm_num) (by norm_num)
+  have h6 := MsGood.trans_eq (T := 28672) h5 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_327680) (by norm_num) (by norm_num)
+  have h7 := MsGood.trans_eq (T := 32768) h6 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_331776) (by norm_num) (by norm_num)
+  have h8 := MsGood.trans_eq (T := 36864) h7 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_335872) (by norm_num) (by norm_num)
+  have h9 := MsGood.trans_eq (T := 40960) h8 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_339968) (by norm_num) (by norm_num)
+  have h10 := MsGood.trans_eq (T := 45056) h9 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_344064) (by norm_num) (by norm_num)
+  have h11 := MsGood.trans_eq (T := 49152) h10 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_348160) (by norm_num) (by norm_num)
+  have h12 := MsGood.trans_eq (T := 53248) h11 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_352256) (by norm_num) (by norm_num)
+  have h13 := MsGood.trans_eq (T := 57344) h12 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_356352) (by norm_num) (by norm_num)
+  have h14 := MsGood.trans_eq (T := 61440) h13 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_360448) (by norm_num) (by norm_num)
+  have h15 := MsGood.trans_eq (T := 65536) h14 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_364544) (by norm_num) (by norm_num)
+  have h16 := MsGood.trans_eq (T := 69632) h15 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_368640) (by norm_num) (by norm_num)
+  have h17 := MsGood.trans_eq (T := 73728) h16 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_372736) (by norm_num) (by norm_num)
+  have h18 := MsGood.trans_eq (T := 77824) h17 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_376832) (by norm_num) (by norm_num)
+  have h19 := MsGood.trans_eq (T := 81920) h18 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_380928) (by norm_num) (by norm_num)
+  have h20 := MsGood.trans_eq (T := 86016) h19 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_385024) (by norm_num) (by norm_num)
+  have h21 := MsGood.trans_eq (T := 90112) h20 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_389120) (by norm_num) (by norm_num)
+  have h22 := MsGood.trans_eq (T := 94208) h21 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_393216) (by norm_num) (by norm_num)
+  have h23 := MsGood.trans_eq (T := 98304) h22 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_397312) (by norm_num) (by norm_num)
+  have h24 := MsGood.trans_eq (T := 102400) h23 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_401408) (by norm_num) (by norm_num)
+  have h25 := MsGood.trans_eq (T := 106496) h24 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_405504) (by norm_num) (by norm_num)
+  have h26 := MsGood.trans_eq (T := 110592) h25 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_409600) (by norm_num) (by norm_num)
+  have h27 := MsGood.trans_eq (T := 114688) h26 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_413696) (by norm_num) (by norm_num)
+  have h28 := MsGood.trans_eq (T := 118784) h27 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_417792) (by norm_num) (by norm_num)
+  have h29 := MsGood.trans_eq (T := 122880) h28 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_421888) (by norm_num) (by norm_num)
+  have h30 := MsGood.trans_eq (T := 126976) h29 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_425984) (by norm_num) (by norm_num)
+  have h31 := MsGood.trans_eq (T := 131072) h30 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_430080) (by norm_num) (by norm_num)
+  have h32 := MsGood.trans_eq (T := 135168) h31 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_434176) (by norm_num) (by norm_num)
+  have h33 := MsGood.trans_eq (T := 139264) h32 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_438272) (by norm_num) (by norm_num)
+  have h34 := MsGood.trans_eq (T := 143360) h33 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_442368) (by norm_num) (by norm_num)
+  have h35 := MsGood.trans_eq (T := 147456) h34 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_446464) (by norm_num) (by norm_num)
+  have h36 := MsGood.trans_eq (T := 151552) h35 (msCheck_sound _ _ _ _ _ _ _ _ _ MoebiusCert.Ms.seg_450560) (by norm_num) (by norm_num)
+  exact h36
